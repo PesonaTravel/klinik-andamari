@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="id">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Klinik Pratama Andamari</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="/assets/css/style.css" />
+	</head>
+	<body>
+		<div id="navbar"></div>
+
+		<main>
+			<!-- ===== HERO ===== -->
+			<section id="beranda" class="hero">
+				<div class="container hero-grid">
+					<div class="hero-copy">
+						<h1>
+							SELAMAT DATANG DI WEBSITE
+							<span class="primary">KLINIK PRATAMA ANDAMARI</span>
+						</h1>
+						<p class="hero-text">
+							Klinik Pratama Andamari memberikan pelayanan kesehatan keluarga
+							dengan tenaga medis profesional, fasilitas modern, dan sistem
+							pendaftaran yang cepat.
+						</p>
+						<a class="btn-primary" href="/pages/kontak-kami.html">Kontak Kami</a>
+					</div>
+					<div class="hero-image">
+						<img
+							src="assets/images/hero-section/hero.png"
+							alt="Konsultasi keluarga di klinik"
+						/>
+					</div>
+				</div>
+			</section>
+
+			<!-- spacer that stays in bg-soft colour -->
+			<div class="hero-spacer"></div>
+
+			<!-- ===== APPOINTMENT CARD (floating) ===== -->
+			<div class="appointment-card-wrapper">
+				<div class="container">
+					<div class="appointment-card" id="appointment-card">
+						<div class="appointment-tabs" data-tab-group>
+							<button class="tab active" data-tab>
+								<span class="tab-dot"></span>
+								Anak ingin Check-up?
+							</button>
+							<button class="tab" data-tab>
+								<span class="tab-dot"></span>
+								Buat Appointment Dok?
+							</button>
+						</div>
+						<div class="appointment-form">
+							<div class="field">
+								<span class="label">Lokasi</span>
+								<div class="input">
+									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+										<path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7Z"/><circle cx="12" cy="9" r="2.5"/>
+									</svg>
+									Surabaya, ID
+								</div>
+							</div>
+							<div class="field">
+								<span class="label">Tanggal</span>
+								<div class="input">
+									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+										<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>
+									</svg>
+									13 Mar 2026
+								</div>
+							</div>
+							<div class="field">
+								<span class="label">Jam</span>
+								<div class="input">
+									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+										<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>
+									</svg>
+									08:00 - 12:00
+								</div>
+							</div>
+							<button class="btn-primary small">Registrasi</button>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- ===== LAYANAN MEDIS ===== -->
+			<section id="layanan" class="section services">
+				<div class="container">
+					<div class="section-title">
+						<h2>Layanan Medis</h2>
+						<p>
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+							eiusmod tempor incididunt ut labore.
+						</p>
+					</div>
+					<div class="service-track">
+						<svg
+							class="service-line"
+							viewBox="0 0 900 120"
+							preserveAspectRatio="none"
+							aria-hidden="true"
+						>
+							<path
+								d="M20,80 C170,10 270,10 450,80 C630,150 730,150 880,80"
+								fill="none"
+								stroke="#d6e6fb"
+								stroke-width="2"
+								stroke-dasharray="6 10"
+							/>
+						</svg>
+						<div class="service-grid">
+							<div class="service-card">
+								<div class="service-icon">
+                                    <img src="assets/images/layanan-medis-section/icon-pelayanan-dokter.png" 
+                                        alt="Icon Pelayanan Dokter" />
+                                </div>
+								<h3>Pelayanan Dokter</h3>
+								<p>
+									Konsultasi medis dengan dokter umum dan spesialis untuk
+									kebutuhan keluarga.
+								</p>
+							</div>
+							<div class="service-card">
+								<div class="service-icon">
+									<img src="assets/images/layanan-medis-section/icon-laboratorium.png" 
+                                        alt="Icon Laboratorium" />
+								</div>
+								<h3>Laboratorium</h3>
+								<p>
+									Hasil pemeriksaan cepat dan akurat dengan peralatan modern.
+								</p>
+							</div>
+							<div class="service-card">
+                                <div class="service-icon">
+									<img src="assets/images/layanan-medis-section/icon-installasi-farmasi.png" 
+                                        alt="Icon Installasi Farmasi" />
+								</div>
+								<h3>Instalasi Farmasi</h3>
+								<p>
+									Penyediaan obat lengkap dengan konsultasi penggunaan yang
+									jelas.
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- ===== ARTIKEL & GALERI ===== -->
+			<section id="artikel" class="section articles">
+				<div class="container">
+					<div class="section-title">
+						<h2>Artikel &amp; Galeri</h2>
+						<p>
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+							eiusmod tempor incididunt ut labore.
+						</p>
+					</div>
+
+					<div class="article-tabs" id="gallery-tab-group" data-gallery-tabs>
+						<button class="article-tab active" data-gallery-tab="popular">Popular</button>
+						<button class="article-tab" data-gallery-tab="artikel">Artikel</button>
+						<button class="article-tab" data-gallery-tab="galeri">Galeri</button>
+						<button class="article-tab" data-gallery-tab="testimoni">Testimoni</button>
+					</div>
+
+					<!-- Popular -->
+					<div class="gallery-grid active" data-tab-content="popular">
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-1.png" alt="Dokter merawat pasien"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-2.png" alt="Pemeriksaan pasien"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-3.png" alt="Pelatihan medis"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-4.png" alt="Operasi"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-5.png" alt="Tim dokter"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-6.png" alt="Ruang tunggu"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-7.png" alt="Konsultasi"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-8.jpg" alt="Fasilitas klinik"/></div>
+					</div>
+
+					<!-- Artikel -->
+					<div class="gallery-grid" data-tab-content="artikel">
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-4.png" alt="Artikel kesehatan 1"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-1.png" alt="Artikel kesehatan 2"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-3.png" alt="Artikel kesehatan 3"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-2.png" alt="Artikel kesehatan 4"/></div>
+					</div>
+
+					<!-- Galeri -->
+					<div class="gallery-grid" data-tab-content="galeri">
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-6.png" alt="Galeri klinik 1"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-5.png" alt="Galeri klinik 2"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-4.png" alt="Galeri klinik 3"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-3.png" alt="Galeri klinik 4"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-2.png" alt="Galeri klinik 5"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-1.png" alt="Galeri klinik 6"/></div>
+					</div>
+
+					<!-- Testimoni -->
+					<div class="gallery-grid" data-tab-content="testimoni">
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-1.png" alt="Testimoni 1"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-2.png" alt="Testimoni 2"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-4.png" alt="Testimoni 4"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-6.png" alt="Testimoni 6"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-3.png" alt="Testimoni 3"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-5.png" alt="Testimoni 5"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-2.png" alt="Testimoni 8"/></div>
+						<div class="gallery-item"><img src="assets/images/artikel-section/article-1.png" alt="Testimoni 7"/></div>
+					</div>
+
+					<div class="section-cta">
+						<a class="btn-primary small" href="#">Selengkapnya</a>
+					</div>
+				</div>
+			</section>
+
+			<!-- ===== TENTANG KAMI ===== -->
+			<section id="tentang" class="section about">
+				<div class="container">
+					<!-- Title & subtitle centered at the top -->
+					<div class="about-header">
+						<h2>Tentang Kami</h2>
+						<p>
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+							eiusmod tempor incididunt ut labore.
+						</p>
+					</div>
+					<div class="about-grid">
+						<div class="about-image">
+							<img
+								src="assets/images/tentang-kami-section/tentang-kami-1.jpg"
+								alt="Tim medis klinik"
+							/>
+						</div>
+						<div class="about-copy">
+							<div class="feature-list">
+								<div class="feature-item">
+									<div class="feature-icon">
+										<svg viewBox="0 0 24 24" aria-hidden="true">
+											<path
+												d="M4 12h16M12 4v16"
+												stroke="#ffffff"
+												stroke-width="2"
+												stroke-linecap="round"
+											/>
+										</svg>
+									</div>
+									<div>
+										<h4>Customer Support</h4>
+										<p>
+											Tim layanan pelanggan siap membantu pendaftaran dan
+											konsultasi Anda.
+										</p>
+									</div>
+								</div>
+								<div class="feature-item">
+									<div class="feature-icon">
+										<svg viewBox="0 0 24 24" aria-hidden="true">
+											<path
+												d="M6 12l4 4 8-8"
+												stroke="#ffffff"
+												stroke-width="2"
+												stroke-linecap="round"
+												stroke-linejoin="round"
+											/>
+										</svg>
+									</div>
+									<div>
+										<h4>Best Price Guaranteed</h4>
+										<p>
+											Biaya terjangkau dengan kualitas layanan terbaik di
+											kelasnya.
+										</p>
+									</div>
+								</div>
+								<div class="feature-item">
+									<div class="feature-icon">
+										<svg viewBox="0 0 24 24" aria-hidden="true">
+											<path
+												d="M12 3l7 7-7 11-7-11 7-7Z"
+												stroke="#ffffff"
+												stroke-width="2"
+												fill="none"
+											/>
+										</svg>
+									</div>
+									<div>
+										<h4>Many Location</h4>
+										<p>
+											Jaringan klinik di berbagai lokasi untuk akses lebih dekat.
+										</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- ===== 2 GAMBAR DI BAWAH TENTANG KAMI ===== -->
+			<section class="section about-gallery-section">
+				<div class="container">
+					<div class="about-gallery">
+						<img
+							src="assets/images/tentang-kami-section/tentang-kami-2.jpg"
+							alt="Keluarga berkonsultasi"
+						/>
+						<img
+							src="assets/images/tentang-kami-section/tentang-kami-3.jpg"
+							alt="Perawatan pasien di klinik"
+						/>
+					</div>
+				</div>
+			</section>
+
+			<!-- ===== DOKTER KAMI – CAROUSEL ===== -->
+			<section id="dokter" class="section doctors">
+				<div class="container">
+					<div class="section-title">
+						<h2>Dokter Kami</h2>
+						<p>
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+							eiusmod tempor incididunt ut labore.
+						</p>
+					</div>
+
+					<div class="doctor-carousel-wrapper" id="doctorCarousel">
+						<div class="doctor-carousel-track" id="doctorTrack">
+							<div class="doctor-card">
+								<div class="doctor-header">
+									<img
+										class="doctor-avatar"
+										src="assets/images/dokter-section/dokter-1.jpg"
+										alt="Dokter Weka Robert"
+									/>
+									<div>
+										<h4>Weka Robert</h4>
+										<span>Dokter Umum</span>
+									</div>
+								</div>
+								<p>
+									"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
+									do eiusmod tempor incididunt."
+								</p>
+							</div>
+							<div class="doctor-card">
+								<div class="doctor-header">
+									<img
+										class="doctor-avatar"
+										src="assets/images/dokter-section/dokter-1.jpg"
+										alt="Dokter Fania Robert"
+									/>
+									<div>
+										<h4>Fania Robert</h4>
+										<span>Dokter Anak</span>
+									</div>
+								</div>
+								<p>
+									"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
+									do eiusmod tempor incididunt."
+								</p>
+							</div>
+							<div class="doctor-card">
+								<div class="doctor-header">
+									<img
+										class="doctor-avatar"
+										src="assets/images/dokter-section/dokter-1.jpg"
+										alt="Dokter Farhan Robert"
+									/>
+									<div>
+										<h4>Farhan Robert</h4>
+										<span>Dokter Gigi</span>
+									</div>
+								</div>
+								<p>
+									"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
+									do eiusmod tempor incididunt."
+								</p>
+							</div>
+							<div class="doctor-card">
+								<div class="doctor-header">
+									<img
+										class="doctor-avatar"
+										src="assets/images/dokter-section/dokter-1.jpg"
+										alt="Dokter Rina Sari"
+									/>
+									<div>
+										<h4>Rina Sari</h4>
+										<span>Dokter Spesialis</span>
+									</div>
+								</div>
+								<p>
+									"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
+									do eiusmod tempor incididunt."
+								</p>
+							</div>
+							<div class="doctor-card">
+								<div class="doctor-header">
+									<img
+										class="doctor-avatar"
+										src="assets/images/dokter-section/dokter-1.jpg"
+										alt="Dokter Budi Santoso"
+									/>
+									<div>
+										<h4>Budi Santoso</h4>
+										<span>Dokter Bedah</span>
+									</div>
+								</div>
+								<p>
+									"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
+									do eiusmod tempor incididunt."
+								</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="doctor-controls">
+						<div class="dots" id="doctorDots"></div>
+						<div class="arrows">
+							<button class="arrow-btn" id="doctorPrev" aria-label="Sebelumnya">
+								<svg viewBox="0 0 24 24" aria-hidden="true">
+									<path
+										d="M15 6l-6 6 6 6"
+										stroke="currentColor"
+										stroke-width="2"
+										fill="none"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+									/>
+								</svg>
+							</button>
+							<button class="arrow-btn" id="doctorNext" aria-label="Selanjutnya">
+								<svg viewBox="0 0 24 24" aria-hidden="true">
+									<path
+										d="M9 6l6 6-6 6"
+										stroke="currentColor"
+										stroke-width="2"
+										fill="none"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+									/>
+								</svg>
+							</button>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<div id="footer"></div>
+
+		<script src="/assets/js/main.js"></script>
+	</body>
+</html>
